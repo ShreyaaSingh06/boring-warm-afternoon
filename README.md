@@ -1,7 +1,6 @@
 # A warm dreamy afternoon
 
-A little corner of the internet dedicated to poems, words, and all the feelings that are sometimes easier to write than explain. Made with HTML and CSS, fuelled by a love for poetry and an unreasonable amount of patience. I would rather write a hundred poems than debug a single line of code, but here we are.....
-
+A little corner of the internet dedicated to poems, words, and feelings that refuse to fit into ordinary conversations. Built with HTML and CSS, against my will and in the name of poetry.If only coding came with the same flow as poetry. Unfortunately, my creativity ends the moment I see a semicolon. I'd rather spend my afternoon reading poetry than debugging code, but apparently, the poems weren't going to upload themselves so, here we are.....
 ## Run it locally
 
 Open `index.html` in a browser. Or start a local server in this folder:
